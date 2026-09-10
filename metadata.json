@@ -1,0 +1,6 @@
+{
+  "name": "Plataforma Centralizada de Cotizaciones y Adjudicación de Proveedores",
+  "description": "Sistema centralizado de cotizaciones, análisis con IA y adjudicación de proveedores para empresas constructoras y obras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
